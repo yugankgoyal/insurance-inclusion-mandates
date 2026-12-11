@@ -1,0 +1,32 @@
+file,column,meaning,unit,source
+rural_quota_dataset.csv,insurer,Life insurer,,IRDAI registration list
+rural_quota_dataset.csv,fy,"Financial year, named by the calendar year in which it ends (2017 = April 2016 to March 2017)",,filing
+rural_quota_dataset.csv,quarter,"Quarter of the financial year: 1 = Apr-Jun, 2 = Jul-Sep, 3 = Oct-Dec, 4 = Jan-Mar",,filing
+rural_quota_dataset.csv,required_rural_share,"Share of new policies the insurer had to write in rural areas that year; blank from FY2025, when the rule was replaced",per cent,regulations; insurer's year of operation
+rural_quota_dataset.csv,rural_policies,New individual policies written in rural areas in the quarter,policies,L-25
+rural_quota_dataset.csv,total_policies,All new individual policies written in the quarter,policies,L-25
+rural_quota_dataset.csv,rural_policies_before,New individual rural policies from April to the end of the previous quarter; blank in quarter 1,policies,L-25
+rural_quota_dataset.csv,total_policies_before,All new individual policies from April to the end of the previous quarter; blank in quarter 1,policies,L-25
+rural_quota_dataset.csv,rural_premium,Premium on the quarter's new individual rural policies,rupees,L-25
+rural_quota_dataset.csv,total_premium,Premium on all the quarter's new individual policies,rupees,L-25
+rural_quota_dataset.csv,rural_sum_assured,Sum assured on the quarter's new individual rural policies,rupees,L-25
+rural_quota_dataset.csv,total_sum_assured,Sum assured on all the quarter's new individual policies,rupees,L-25
+rural_quota_dataset.csv,policies_all_bands,New individual policies in the quarter as reported by premium band (single plus regular premium),policies,L-36
+rural_quota_dataset.csv,policies_upto_10k,"Of those, policies with premium up to Rs 10,000",policies,L-36
+rural_quota_dataset.csv,policies_upto_25k,"Of those, policies with premium up to Rs 25,000",policies,L-36
+rural_quota_dataset.csv,single_premium_policies,"Of those, single-premium policies",policies,L-36
+rural_quota_dataset.csv,single_premium_upto_10k,"Single-premium policies with premium up to Rs 10,000",policies,L-36
+rural_quota_dataset.csv,persistency_13m,"Share of the policies sold in this quarter that paid the premium due in the 13th month, by number of policies",per cent,"L-22, one year later"
+rural_quota_dataset.csv,persistency_13m_premium,"The same, weighted by premium",per cent,"L-22, one year later"
+rural_quota_dataset.csv,persistency_25m,"Share still paying in the 25th month, by number of policies",per cent,"L-22, two years later"
+rural_quota_dataset.csv,persistency_37m,Share still paying in the 37th month,per cent,L-22
+rural_quota_dataset.csv,persistency_49m,Share still paying in the 49th month,per cent,L-22
+rural_quota_dataset.csv,persistency_61m,Share still paying in the 61st month,per cent,L-22
+rural_quota_dataset.csv,persistency_covers_rural,"Whether the insurer's persistency figures include rural and micro-insurance policies: yes, no, not stated",,L-22 notes
+rural_quota_dataset.csv,persistency_cohort,"Which policies the quarter's persistency figure refers to: same quarter, shifted one month, not stated",,L-22 notes
+rural_quota_dataset.csv,share_agents,Share of new individual policies sold through individual agents,per cent,L-38
+rural_quota_dataset.csv,share_banks,Share sold through banks acting as corporate agents,per cent,L-38
+rural_quota_dataset.csv,share_other_corporate_agents,Share sold through other corporate agents,per cent,L-38
+rural_quota_dataset.csv,share_brokers,Share sold through brokers,per cent,L-38
+rural_quota_dataset.csv,share_direct,Share sold directly by the insurer,per cent,L-38
+rural_quota_dataset.csv,share_micro_agents,Share sold through micro-insurance agents,per cent,L-38
